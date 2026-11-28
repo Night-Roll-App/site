@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Import your game music, MIDI and sounds &middot; Night Roll guides</title>
+<meta name="description" content="Bring in the game-music files you own, a whole set at a time, plus MIDI, SoundFont banks and audio. Night Roll and the Retro Player.">
+<meta name="theme-color" content="#0D1120">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock">
+<meta property="og:title" content="Import your game music, MIDI and sounds &middot; Night Roll guides">
+<meta property="og:description" content="Bring in the game-music files you own, a whole set at a time, plus MIDI, SoundFont banks and audio. Night Roll and the Retro Player.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../fonts/martian-mono.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css?v=13">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../" aria-label="Night Roll apps, home">
+      <img class="pixel" src="../../img/icons/night-roll-128.png" width="32" height="32" alt="">
+      <span>NIGHT <span class="slashes">//</span> ROLL</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+<li><a href="../../">Apps</a></li>
+<li><a href="../../night-roll/">Night Roll</a></li>
+<li><a href="../../fretworks/">Fretworks</a></li>
+<li><a href="../../tuner/">Tuner</a></li>
+<li><a href="../../retro-player/">Retro Player</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../support/">Support</a></li>
+      </ul>
+    </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main (compact)">
+        <ul>
+<li><a href="../../">Apps</a></li>
+<li><a href="../../night-roll/">Night Roll</a></li>
+<li><a href="../../fretworks/">Fretworks</a></li>
+<li><a href="../../tuner/">Tuner</a></li>
+<li><a href="../../retro-player/">Retro Player</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../support/">Support</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+<section class="roll page-head app-roll">
+  <div class="wrap">
+    <p class="crumb"><a href="../">Guides</a> / Night Roll</p>
+    <h1>Import your game music, MIDI and sounds</h1>
+    <p>Bring in the game-music files you own, a whole set at a time, plus MIDI, SoundFont banks and audio. Night Roll and the Retro Player.</p>
+    <ul class="applies" aria-label="Applies to"><li>Night Roll</li><li>Night Roll Web</li><li>Retro Player</li></ul>
+  </div>
+</section>
+
+<section class="section app-roll" style="padding-top:8px">
+  <div class="wrap guide-body prose">
+    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#s0">Get the files onto your iPad</a></li><li><a href="#s1">What to pick for each format</a></li><li><a href="#s2">Night Roll: import</a></li><li><a href="#s3">Retro Player: import</a></li><li><a href="#s4">Fretworks: songs to practise</a></li></ul></nav>
+<h2 id="s0">Get the files onto your iPad</h2>
+<p>Night Roll and the Retro Player read files from the Files app: <strong>On My iPad</strong>, iCloud Drive, a USB drive, or any storage provider that shows in Files. AirDrop and the share sheet work too. Keep a set's files together in one folder.</p>
+<div class="callout"><p><strong>Files you own.</strong> The apps include no game music and link to no file archives. Import your own collection, homebrew releases, or music you wrote.</p></div>
+<h2 id="s1">What to pick for each format</h2>
+<div class="table-scroll"><table class="specs">
+  <thead><tr><th scope="col">Format</th><th scope="col">Era</th><th scope="col">Pick</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">NSF</th><td>8-bit home console</td><td>The <code>.nsf</code>, plus its <code>.m3u</code> playlist if it has one (it names the tracks)</td></tr>
+    <tr><th scope="row">GBS</th><td>8-bit handheld</td><td>The <code>.gbs</code>, plus its <code>.m3u</code></td></tr>
+    <tr><th scope="row">SPC</th><td>16-bit home console</td><td>Every <code>.spc</code> of the set, picked together</td></tr>
+    <tr><th scope="row">VGM</th><td>8- and 16-bit chips</td><td><code>.vgm</code> or <code>.vgz</code>. Read note by note; plays on instrument voices</td></tr>
+    <tr><th scope="row">PSF</th><td>32-bit era</td><td>Every <code>.minipsf</code> plus the one <code>.psflib</code>, picked together</td></tr>
+    <tr><th scope="row">USF</th><td>64-bit era</td><td>Every <code>.miniusf</code> plus the one <code>.usflib</code></td></tr>
+    <tr><th scope="row">PSF2</th><td>The generation after</td><td>Every <code>.minipsf2</code> / <code>.psf2</code> plus the one <code>.psf2lib</code></td></tr>
+    <tr><th scope="row">MIDI</th><td>Any</td><td><code>.mid</code>, <code>.midi</code>, <code>.smf</code>, <code>.kar</code>, <code>.rmi</code>, one or many</td></tr>
+  </tbody>
+</table></div>
+<p>A playlist picked on its own later names the tracks of a set you already imported.</p>
+<p><strong>Refused, with the reason named:</strong> an 8-bit file whose music needs an extra sound chip from the cartridge (the app names the chip), and a PSF2 set that holds only streamed audio rather than notes.</p>
+<h2 id="s2">Night Roll: import</h2>
+<ol class="steps">
+  <li>Open <span class="ui">File &rsaquo; Import&hellip;</span>. One screen lists every format with what it needs.</li>
+  <li>Tap <span class="ui">Choose files&hellip;</span> and pick the set's files together (select several in the picker). Night Roll Web also takes a <code>.zip</code> of a set.</li>
+  <li>A capture runs for each track: it plays the file through the sound-chip emulation, writes every channel as its own track, finds the loop and trims it, and fits the tempo. It keeps running if you close the panel.</li>
+  <li>The tracks land as a local album named for the set. Audition and rename each one.</li>
+  <li>Press <span class="ui">Play</span>. Use the <span class="ui">Chip | MIDI</span> switch to hear the original chip voices or instrument voices.</li>
+</ol>
+<figure><div class="ipad"><img src="../../img/shots/nr-blades-roll-1269.webp" srcset="../../img/shots/nr-blades-roll-720.webp 720w, ../../img/shots/nr-blades-roll-1269.webp 1269w" sizes="(min-width: 900px) 640px, 92vw" width="1269" height="952" loading="lazy" decoding="async" alt="A song in Night Roll with six tracks named pulse1, pulse2, triangle, drums, pulse2.1 and pulse1.1, each a different color"></div><figcaption>Each channel is its own track. Shown: an original song by Josh Cough.</figcaption></figure>
+<p><strong>MIDI</strong> asks where it belongs: <em>Keep local</em> (this iPad only) or <em>Create album</em> for several at once.</p>
+<p><strong>SoundFont (.sf2):</strong> one bank; its presets become voices you can give any track.</p>
+<p><strong>Audio</strong> (.wav, .mp3, .m4a, .aif; Night Roll also .flac): becomes a new song at 4/4, 120 BPM, with empty tracks to write against.</p>
+<h2 id="s3">Retro Player: import</h2>
+<ol class="steps">
+  <li>Open the <strong>Library</strong> tab and tap <span class="ui">Import files&hellip;</span>, or share files to the Retro Player from another app.</li>
+  <li>Pick a file, a set's files together, or a <code>.zip</code> of a set with its playlist.</li>
+  <li>The set appears in the Library with its tracks named and in order. Tap a track to play.</li>
+</ol>
+<p><a href="../retro-player/">More about the Retro Player</a></p>
+<h2 id="s4">Fretworks: songs to practise</h2>
+<p>Fretworks imports MIDI, MusicXML (<code>.musicxml</code>, <code>.mxl</code>), Guitar Pro (<code>.gp</code>, <code>.gp5</code>), guitar-arrangement <code>.xml</code>, <code>.psarc</code> song archives and text tab. Open the file in Fretworks from Files or the share sheet, or use <span class="ui">Import music&hellip;</span> in Exercises or Settings. <a href="../fretworks-start/#s6">Practising a song</a>.</p>
+    <div class="guide-next"><a class="btn" href="../">All guides</a><a class="btn" href="../night-roll-start/">Getting started with Night Roll</a><a class="btn" href="../learning-mode/">Learning mode and Normal mode</a><a class="btn" href="../../support/">Support</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../.././"><img class="pixel" src="../../img/icons/night-roll-128.png" width="32" height="32" alt=""><span>NIGHT <span class="slashes">//</span> ROLL</span></a>
+      <p class="fine">Music apps for iPad and iPhone by Josh Cough.<br>No accounts, no ads, no tracking.</p>
+      <p class="fine">Questions: <a href="mailto:nightrollapp@gmail.com">nightrollapp@gmail.com</a></p>
+    </div>
+    <div>
+      <h2>Apps</h2>
+      <ul>
+        <li><a href="../../night-roll/">Night Roll</a></li>
+        <li><a href="../../night-roll/#web">Night Roll Web</a></li>
+        <li><a href="../../fretworks/">Night Roll Fretworks</a></li>
+        <li><a href="../../tuner/">Night Roll Tuner</a></li>
+        <li><a href="../../retro-player/">Night Roll Retro Player</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Help</h2>
+      <ul>
+        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../support/">Support</a></li>
+        <li><a href="../../support/#import">Importing your files</a></li>
+        <li><a href="../../privacy/">Privacy</a></li>
+        <li><a href="../../press/">Press kit</a></li>
+      </ul>
+      <p class="fine">&copy; 2026 Josh Cough. App Store is a service mark of Apple Inc.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

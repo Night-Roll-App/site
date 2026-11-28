@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Night Roll Retro Player</title>
-<meta name="description" content="Coming soon for iPhone and iPad: play your own chip-music files and watch every note on a scrolling piano roll, with mute and solo for every track.">
+<meta name="description" content="Coming soon for iPhone and iPad: import your own video-game music files and hear them with their original chip sound while every channel scrolls by on a piano roll.">
 <meta name="theme-color" content="#0D1120">
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock">
 <meta property="og:title" content="Night Roll Retro Player">
-<meta property="og:description" content="Coming soon for iPhone and iPad: play your own chip-music files and watch every note on a scrolling piano roll, with mute and solo for every track.">
+<meta property="og:description" content="Coming soon for iPhone and iPad: import your own video-game music files and hear them with their original chip sound while every channel scrolls by on a piano roll.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/martian-mono.woff2?v=2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=11">
+<link rel="stylesheet" href="../css/site.css?v=13">
 </head>
 <body class="app-retro">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,6 +32,7 @@
 <li><a href="../fretworks/">Fretworks</a></li>
 <li><a href="../tuner/">Tuner</a></li>
 <li><a href="../retro-player/" aria-current="page">Retro Player</a></li>
+<li><a href="../guides/">Guides</a></li>
 <li><a href="../support/">Support</a></li>
       </ul>
     </nav>
@@ -44,6 +45,7 @@
 <li><a href="../fretworks/">Fretworks</a></li>
 <li><a href="../tuner/">Tuner</a></li>
 <li><a href="../retro-player/" aria-current="page">Retro Player</a></li>
+<li><a href="../guides/">Guides</a></li>
 <li><a href="../support/">Support</a></li>
         </ul>
       </nav>
@@ -57,15 +59,49 @@
   <div class="wrap">
     <div>
       <img class="icon pixel" src="../img/icons/retro-player-256.png" width="256" height="256" alt="Night Roll Retro Player app icon: Spoony the bard with a plumed hat, playing a gold harp">
-      <p class="sub">Chip music with a piano roll <span class="tag">Coming soon</span></p>
-      <h1>Watch every note of your chip music.</h1>
-      <p class="lede">Night Roll Retro Player plays the sound-chip music files you already have and shows every note while it plays. Mute a track to hear what is underneath, solo the bass line, turn the drums down. Nothing you do changes the file.</p>
+      <p class="sub">Your video-game music, note by note <span class="tag">Coming soon</span></p>
+      <h1>Import your game music. Watch every channel play.</h1>
+      <p class="lede">Bring in the video-game music files you own, from 8-bit consoles to the 64-bit era and the generation after. Retro Player plays them with their original sound-chip voices and shows every channel as its own colored track while it plays, in the background and from the lock screen too.</p>
       <div class="cta"><a class="store" data-appstore="retro-player" role="link" aria-disabled="true" title="App Store link coming once the app is approved"><span><small>Coming soon to the</small><strong>App Store</strong></span></a></div>
+      <div class="cta" style="margin-top:12px"><a class="btn" href="#import">What it plays</a></div>
       <ul class="facts"><li>iPhone &amp; iPad</li><li>$2.99</li><li>No account</li><li>No downloads</li></ul>
     </div>
     <div class="phones">
       <div class="phone"><img src="../img/shots/rp-390x844-roll-spoony.webp" width="393" height="847" loading="eager" decoding="async" alt="Retro Player on iPhone playing a public-domain starter on the piano roll, tracks in different colors under section and chord bands"></div>
       <div class="phone"><img src="../img/shots/rp-430x932-fall.webp" width="434" height="942" loading="eager" decoding="async" alt="Fall view on iPhone: notes drop onto a piano keyboard as they sound"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section lead-section" id="import">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="band">Bring in your own game music</p>
+      <h2>The files you own, played with the original chip sound</h2>
+      <p>Import from Files or share from any app. A single file, a whole set, or a zip with its playlist: the set lands in your library with its tracks named and in order.</p>
+    </div>
+    <ul class="fmt-grid" aria-label="File formats Retro Player plays">
+      <li><b>NSF</b><span>8-bit home console</span><small>.nsf</small></li>
+      <li><b>GBS</b><span>8-bit handheld</span><small>.gbs</small></li>
+      <li><b>VGM</b><span>8- and 16-bit sound chips</span><small>.vgm .vgz &middot; plays on instrument voices</small></li>
+      <li><b>SPC</b><span>16-bit home console</span><small>.spc</small></li>
+      <li><b>PSF</b><span>32-bit era</span><small>.psf .minipsf + .psflib</small></li>
+      <li><b>USF</b><span>64-bit era</span><small>.usf .miniusf + .usflib</small></li>
+      <li><b>PSF2</b><span>The generation after</span><small>.psf2 .minipsf2 + .psf2lib</small></li>
+      <li><b>MIDI &amp; ZIP</b><span>Plus zips of any of these</span><small>.mid .zip (+ .m3u)</small></li>
+    </ul>
+    <div class="feature" style="padding-top:8px">
+      <div>
+        <ul class="checks">
+          <li><strong>Every channel, its own track.</strong> Each sound channel scrolls by in its own color on the piano roll.</li>
+          <li><strong>The original sound.</strong> NSF, GBS, SPC, PSF, PSF2 and USF play through our own emulation of the original sound chips. VGM files play on instrument voices.</li>
+          <li><strong>Mute, solo, turn it down.</strong> Hear what's underneath the melody, solo the bass line. Nothing you do changes the file.</li>
+          <li><strong>Keeps playing.</strong> Background playback, lock-screen and headphone controls.</li>
+          <li><strong>Loops that end.</strong> Choose how many times a looping song plays (1, 2, 3 or forever) and how long it fades.</li>
+        </ul>
+        <div class="callout" style="--app:var(--c-retro)"><p><strong>Files you own.</strong> Retro Player includes no game music, has no catalog or store, and links to no file archives. <a href="../support/#import">Import tips</a></p></div>
+      </div>
+      <figure><div class="ipad"><img src="../img/shots/rp-932x430-settings.webp" width="941" height="435" loading="lazy" alt="The Settings tab in landscape: loop count and fade length"></div><figcaption>Settings: loop count and fade.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -100,16 +136,6 @@
         <div class="phone"><img src="../img/shots/rp-390x844-library.webp" width="393" height="847" loading="lazy" decoding="async" alt="The Library tab with a search field, an Import files button and the four public-domain starters"></div>
         <div class="phone"><img src="../img/shots/rp-390x844-tracks.webp" width="393" height="847" loading="lazy" decoding="async" alt="The Tracks tab: melody, chords and bass, each with mute, solo and a volume slider"></div>
       </div>
-    </div>
-    <div class="feature">
-      <div>
-        <p class="band">Plays</p>
-        <h3>The formats, not the music</h3>
-        <ul class="formats"><li>NSF</li><li>NSFe</li><li>GBS</li><li>SPC</li><li>VGM</li><li>VGZ</li><li>PSF</li><li>PSF2</li><li>USF</li><li>MIDI</li><li>ZIP</li></ul>
-        <p>Zip archives import the whole set and its playlist in one go. The original sound-chip data is played back by our own sound engine.</p>
-        <p><a href="../support/#import">How to import your files</a></p>
-      </div>
-      <figure><div class="ipad"><img src="../img/shots/rp-932x430-settings.webp" width="941" height="435" loading="lazy" alt="The Settings tab in landscape: loop count and fade length"></div><figcaption>Settings: loop count and fade.</figcaption></figure>
     </div>
     <div class="feature flip">
       <div>
@@ -146,6 +172,14 @@
   </div>
 </section>
 
+<section class="section" id="guides">
+  <div class="wrap">
+    <div class="section-head"><p class="band">Guides</p><h2>Step by step</h2></div>
+    <ul class="guide-list"><li class="app-retro"><a href="../guides/retro-player/">Using the Retro Player</a></li><li class="app-retro"><a href="../guides/import-game-music/">What to pick for each format</a></li><li class="app-retro"><a href="../guides/files-and-backups/">Files and backups</a></li></ul>
+    <p style="margin-top:16px"><a href="../guides/">All guides</a></p>
+  </div>
+</section>
+
 </main>
 <footer class="site-foot">
   <div class="wrap">
@@ -167,6 +201,7 @@
     <div>
       <h2>Help</h2>
       <ul>
+        <li><a href="../guides/">Guides</a></li>
         <li><a href="../support/">Support</a></li>
         <li><a href="../support/#import">Importing your files</a></li>
         <li><a href="../privacy/">Privacy</a></li>

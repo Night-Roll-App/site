@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Set up the AI &middot; Night Roll guides</title>
+<meta name="description" content="Exactly what turns the AI on in Night Roll Web, Night Roll and Fretworks: where it runs, what you enter, and what it costs (nothing from us).">
+<meta name="theme-color" content="#0D1120">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock">
+<meta property="og:title" content="Set up the AI &middot; Night Roll guides">
+<meta property="og:description" content="Exactly what turns the AI on in Night Roll Web, Night Roll and Fretworks: where it runs, what you enter, and what it costs (nothing from us).">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../fonts/martian-mono.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css?v=13">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../" aria-label="Night Roll apps, home">
+      <img class="pixel" src="../../img/icons/night-roll-128.png" width="32" height="32" alt="">
+      <span>NIGHT <span class="slashes">//</span> ROLL</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+<li><a href="../../">Apps</a></li>
+<li><a href="../../night-roll/">Night Roll</a></li>
+<li><a href="../../fretworks/">Fretworks</a></li>
+<li><a href="../../tuner/">Tuner</a></li>
+<li><a href="../../retro-player/">Retro Player</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../support/">Support</a></li>
+      </ul>
+    </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main (compact)">
+        <ul>
+<li><a href="../../">Apps</a></li>
+<li><a href="../../night-roll/">Night Roll</a></li>
+<li><a href="../../fretworks/">Fretworks</a></li>
+<li><a href="../../tuner/">Tuner</a></li>
+<li><a href="../../retro-player/">Retro Player</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../support/">Support</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+<section class="roll page-head app-roll">
+  <div class="wrap">
+    <p class="crumb"><a href="../">Guides</a> / Set up</p>
+    <h1>Set up the AI</h1>
+    <p>Exactly what turns the AI on in Night Roll Web, Night Roll and Fretworks: where it runs, what you enter, and what it costs (nothing from us).</p>
+    <ul class="applies" aria-label="Applies to"><li>Night Roll Web</li><li>Night Roll</li><li>Fretworks</li></ul>
+  </div>
+</section>
+
+<section class="section app-roll" style="padding-top:8px">
+  <div class="wrap guide-body prose">
+    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#s0">Before you start</a></li><li><a href="#s1">Night Roll Web: a model on the iPad</a></li><li><a href="#s2">Night Roll Web: your own server</a></li><li><a href="#s3">Night Roll (native)</a></li><li><a href="#s4">Fretworks</a></li><li><a href="#s5">What to ask</a></li></ul></nav>
+<h2 id="s0">Before you start</h2>
+<ul>
+  <li>The AI is optional. Every app works fully without it.</li>
+  <li>No app ships an AI key or runs an AI service, and there is no subscription. The AI runs on your iPad, or on a server of your own.</li>
+  <li>The Tuner and the Retro Player have no AI.</li>
+</ul>
+<div class="table-scroll"><table class="specs">
+  <thead><tr><th scope="col">App</th><th scope="col">On the iPad</th><th scope="col">Your own server</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Night Roll Web</th><td>A small model (0.4 to 4 GB), downloaded once; needs WebGPU</td><td>Any OpenAI-compatible server (LM Studio, Ollama), https address</td></tr>
+    <tr><th scope="row">Night Roll</th><td>Apple's on-device model answers questions about the app; it doesn't edit songs</td><td>The song chat (the co-composer) uses a server at an https address</td></tr>
+    <tr><th scope="row">Fretworks</th><td>Apple's on-device model (Apple Intelligence)</td><td>Your server's address, with a token if it wants one</td></tr>
+  </tbody>
+</table></div>
+<h2 id="s1">Night Roll Web: a model on the iPad</h2>
+<ol class="steps">
+  <li>Open <span class="ui">File &rsaquo; Settings&hellip; &rsaquo; AI model</span>.</li>
+  <li>Choose <strong>In this browser</strong> and pick a model. Smaller models download faster and answer faster; larger ones answer better.</li>
+  <li>Tap <span class="ui">Test</span>. It checks that this iPad supports WebGPU and whether the model is downloaded.</li>
+  <li>Open the AI panel (<span class="ui">&#10022; AI</span>) and ask something. The first question downloads the model once; after that it runs on the iPad and nothing leaves it.</li>
+</ol>
+<h2 id="s2">Night Roll Web: your own server</h2>
+<p>Run an OpenAI-compatible server on a computer you own. Two free options:</p>
+<ul>
+  <li><strong>LM Studio:</strong> load a model, then start its server with CORS on: Developer tab &rsaquo; Start Server, and in Server settings turn on <strong>Enable CORS</strong>. Its address is <code>http://localhost:1234</code> on that computer.</li>
+  <li><strong>Ollama:</strong> it must allow the app's origin. Quit Ollama, run <code>launchctl setenv OLLAMA_ORIGINS "*"</code> (on a Mac), and start Ollama again. Its address is <code>http://localhost:11434</code>.</li>
+</ul>
+<ol class="steps">
+  <li>In Night Roll Web, open <span class="ui">File &rsaquo; Settings&hellip; &rsaquo; AI model</span> and choose <strong>On a server</strong>.</li>
+  <li>Enter the server's address, and an API key only if your server asks for one.</li>
+  <li>Tap <span class="ui">Test</span>. It lists the server's models and picks one, or says exactly what's wrong: server off, CORS not enabled, an https page talking to an http server, or no answer in 8 seconds.</li>
+  <li>The first time you point it at another machine, it asks once before sending your notes there.</li>
+</ol>
+<div class="callout"><p><strong>The iPad can only reach an https address.</strong> A server at <code>http://&hellip;</code> on your network won't work from the iPad. Put it behind https (a reverse proxy or a private network service with a certificate); the apps don't provide one.</p></div>
+<p>Settings save themselves as you leave each field. There is no Save button.</p>
+<h2 id="s3">Night Roll (native)</h2>
+<ol class="steps">
+  <li>Open <span class="ui">Settings &rsaquo; AI</span>.</li>
+  <li><strong>server:</strong> the https address of your server. <strong>model:</strong> leave blank for the default, or type a model id; the menu next to it lists the known ones. <strong>key:</strong> only if your server asks. <strong>context:</strong> the token window the model was loaded with (8192 if you're not sure).</li>
+  <li>Tap <span class="ui">Test</span>. It lists the models it can reach.</li>
+</ol>
+<p><strong>On this iPad</strong> (in the model menu, on iPads with Apple Intelligence) uses Apple's on-device model. It answers questions about the app and sends nothing anywhere, but it doesn't run the song chat or edit songs.</p>
+<div class="callout"><p>The native edition's server setup is still being written up. Until it is, Night Roll Web is the simpler way to use the co-composer with a model on the iPad.</p></div>
+<p>Keys are kept in the iPad's Keychain, for this app only, and never written to a file.</p>
+<h2 id="s4">Fretworks</h2>
+<ol class="steps">
+  <li>Tap <span class="ui">&#10022; AI</span> in the top bar. By default it answers with Apple's on-device model, so it needs an iPad with Apple Intelligence turned on (iPad <span class="ui">Settings &rsaquo; Apple Intelligence &amp; Siri</span>). Nothing leaves the iPad.</li>
+  <li>Ask what something in the app does, or tell it to set something up: <em>&ldquo;a C major scale, 8ths, 80 BPM&rdquo;</em>. It does only what you ask in that message.</li>
+  <li>To use your own server instead: type its address (and a token, if it wants one) in <span class="ui">&#9881; Settings &rsaquo; AI</span>, press <span class="ui">Test</span>, then pick it in the chat's model menu.</li>
+</ol>
+<p>A server of your own can send notifications; iPadOS asks once whether the app may notify you.</p>
+<h2 id="s5">What to ask</h2>
+<p>In Night Roll the AI acts on the song that is open: write the notes you dictate, run the Drummer or the Bassist, repeat or insert bars, transpose or quantize, change a track, mark sections and chords, play or loop bars, export. <a href="../../night-roll/#ai">Example asks</a>. In the app, <span class="ui">Help &rsaquo; AI</span> lists every command with a phrase that works.</p>
+<p>In Learning mode it won't hand you the answers about a song you're studying; see <a href="../learning-mode/">Learning mode and Normal mode</a>.</p>
+    <div class="guide-next"><a class="btn" href="../">All guides</a><a class="btn" href="../audio-input/">Connect your guitar or bass</a><a class="btn" href="../files-and-backups/">Where your files live, and backups</a><a class="btn" href="../../support/">Support</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../.././"><img class="pixel" src="../../img/icons/night-roll-128.png" width="32" height="32" alt=""><span>NIGHT <span class="slashes">//</span> ROLL</span></a>
+      <p class="fine">Music apps for iPad and iPhone by Josh Cough.<br>No accounts, no ads, no tracking.</p>
+      <p class="fine">Questions: <a href="mailto:nightrollapp@gmail.com">nightrollapp@gmail.com</a></p>
+    </div>
+    <div>
+      <h2>Apps</h2>
+      <ul>
+        <li><a href="../../night-roll/">Night Roll</a></li>
+        <li><a href="../../night-roll/#web">Night Roll Web</a></li>
+        <li><a href="../../fretworks/">Night Roll Fretworks</a></li>
+        <li><a href="../../tuner/">Night Roll Tuner</a></li>
+        <li><a href="../../retro-player/">Night Roll Retro Player</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Help</h2>
+      <ul>
+        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../support/">Support</a></li>
+        <li><a href="../../support/#import">Importing your files</a></li>
+        <li><a href="../../privacy/">Privacy</a></li>
+        <li><a href="../../press/">Press kit</a></li>
+      </ul>
+      <p class="fine">&copy; 2026 Josh Cough. App Store is a service mark of Apple Inc.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

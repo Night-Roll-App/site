@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/martian-mono.woff2?v=2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=11">
+<link rel="stylesheet" href="../css/site.css?v=13">
 </head>
 <body class="app-roll">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,6 +32,7 @@
 <li><a href="../fretworks/">Fretworks</a></li>
 <li><a href="../tuner/">Tuner</a></li>
 <li><a href="../retro-player/">Retro Player</a></li>
+<li><a href="../guides/">Guides</a></li>
 <li><a href="../support/">Support</a></li>
       </ul>
     </nav>
@@ -44,6 +45,7 @@
 <li><a href="../fretworks/">Fretworks</a></li>
 <li><a href="../tuner/">Tuner</a></li>
 <li><a href="../retro-player/">Retro Player</a></li>
+<li><a href="../guides/">Guides</a></li>
 <li><a href="../support/">Support</a></li>
         </ul>
       </nav>
@@ -59,11 +61,95 @@
       <img class="icon pixel" src="../img/icons/night-roll-256.png" width="256" height="256" alt="Night Roll app icon: Nocturno the wizard">
       <p class="sub">Piano roll and score studio</p>
       <h1>See every voice. Mark what you hear.</h1>
-      <p class="lede">Night Roll is a piano roll and a score for studying music one voice at a time. Open a song, loop it, slow it down, and write down the sections and chords you find, in a plain-text file you own.</p>
-      <div class="cta"><a class="store" data-appstore="night-roll" role="link" aria-disabled="true" title="App Store link coming once the app is approved"><span><small>Coming soon to the</small><strong>App Store</strong></span></a><a class="btn" href="#editions">Native or Web?</a></div>
+      <p class="lede">Night Roll is a piano roll and a score for studying music one voice at a time. Bring in the game music you own and every sound channel becomes its own track. Loop it, slow it down, mark what you hear, and write new music with an AI co-composer that does exactly what you ask.</p>
+      <div class="cta"><a class="store" data-appstore="night-roll" role="link" aria-disabled="true" title="App Store link coming once the app is approved"><span><small>Coming soon to the</small><strong>App Store</strong></span></a><a class="btn" href="#game-music">Your game music</a><a class="btn" href="#ai">AI co-composer</a></div>
       <ul class="facts"><li>Night Roll &middot; iPad &middot; $4.99</li><li>Night Roll Web &middot; iPad &middot; $4.99</li><li>No account</li></ul>
     </div>
     <figure><div class="ipad"><img src="../img/shots/nr-01-roll-1400.webp" srcset="../img/shots/nr-01-roll-720.webp 720w, ../img/shots/nr-01-roll-1400.webp 1400w" sizes="(min-width: 900px) 640px, 92vw" width="1400" height="1050" loading="eager" decoding="async" alt="Night Roll piano roll showing a two-track starter piece, with section bands and chord labels above the notes and the transport bar at the top"></div></figure>
+  </div>
+</section>
+
+<section class="section lead-section" id="game-music">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="band">Your game music</p>
+      <h2>Bring in the music you grew up with</h2>
+      <p>Night Roll is more than a player. Import the video-game music files you own, from 8-bit consoles to the 64-bit era and the generation after, and each song becomes a piano roll you can study, loop, slow down, annotate and edit, one track for every sound channel.</p>
+    </div>
+    <ul class="fmt-grid" aria-label="Game-music file formats Night Roll reads">
+      <li><b>NSF</b><span>8-bit home console</span><small>.nsf</small></li>
+      <li><b>GBS</b><span>8-bit handheld</span><small>.gbs</small></li>
+      <li><b>VGM</b><span>8- and 16-bit sound chips</span><small>.vgm .vgz &middot; plays on instrument voices</small></li>
+      <li><b>SPC</b><span>16-bit home console</span><small>.spc</small></li>
+      <li><b>PSF</b><span>32-bit era</span><small>.psf .minipsf + .psflib</small></li>
+      <li><b>USF</b><span>64-bit era</span><small>.usf .miniusf + .usflib</small></li>
+      <li><b>PSF2</b><span>The generation after</span><small>.psf2 .minipsf2 + .psf2lib</small></li>
+      <li><b>MIDI</b><span>Any era, any source</span><small>.mid .midi .kar .rmi</small></li>
+    </ul>
+    <div class="feature" style="padding-top:8px">
+      <div>
+        <ul class="checks">
+          <li><strong>Every channel is its own track.</strong> The pulse waves, the triangle bass, the noise drums, each sample voice: read note by note from the file and laid out in color.</li>
+          <li><strong>Hear the original sound.</strong> Play the song with its own sound-chip voices, or flip the Chip | MIDI switch and hear the same notes on instrument voices. VGM files read note by note but play on instrument voices.</li>
+          <li><strong>Pull it apart.</strong> Mute, solo and re-voice any channel, loop the hard bar, slow it to half speed with the pitch kept.</li>
+          <li><strong>Make it yours.</strong> Edit a copy, rearrange it, write your own part over it, and export a score, tab, MusicXML or MIDI.</li>
+          <li><strong>Bring the whole set.</strong> Pick a set's files together, with its .m3u playlist when it has one, and the tracks arrive named and in order. Night Roll Web also takes a zip.</li>
+        </ul>
+        <div class="callout"><p><strong>Files you own.</strong> Night Roll ships no game music and links to no file archives. It reads files you already have, from your own collection, homebrew releases, or music you wrote. <a href="../support/#import">Import tips</a></p></div>
+      </div>
+      <figure><div class="ipad"><img src="../img/shots/nr-blades-roll-1269.webp" srcset="../img/shots/nr-blades-roll-720.webp 720w, ../img/shots/nr-blades-roll-1269.webp 1269w" sizes="(min-width: 900px) 640px, 92vw" width="1269" height="952" loading="lazy" decoding="async" alt="A chip-style song in Night Roll with six tracks named pulse1, pulse2, triangle, drums, pulse2.1 and pulse1.1, each a different color on the piano roll, under section and chord bands"></div><figcaption>One track per channel: pulse1, pulse2, triangle, drums. Shown: Blades Under a Red Moon, an original song by Josh Cough.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section lead-section" id="ai">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="band">AI co-composer</p>
+      <h2>Tell it what you want. It does exactly that.</h2>
+      <p>Open the AI panel and talk to your song. It sees the bars in view, your cursor, your selection and your annotations, so &ldquo;bar 9&rdquo; means your bar 9. Ask it to write notes, run the Drummer or the Bassist, rearrange bars, change a track, or play a passage, and it acts in the app. Every edit is one undo step.</p>
+    </div>
+    <div class="asks">
+      <section><h3>Write</h3><ul>
+        <li>On pulse 2, write C5 at bar 3 beat 1, an eighth, then D5 on beat 1.5.</li>
+        <li>Drums for bars 5 to 12, a bit less energy.</li>
+        <li>Bass line for bars 1 to 16, walking, follow the drums.</li>
+        <li>That one again, quieter.</li>
+        <li>Add a track called pad.</li>
+      </ul></section>
+      <section><h3>Arrange</h3><ul>
+        <li>Repeat bars 5 and 6 right after themselves.</li>
+        <li>Transpose the lead in bars 9 to 16 up an octave.</li>
+        <li>Quantize the bass in the chorus to sixteenths.</li>
+        <li>Insert two empty bars at bar 9.</li>
+        <li>Mute the noise channel.</li>
+      </ul></section>
+      <section><h3>Mark and study</h3><ul>
+        <li>Mark bars 6 to 12 as section A.</li>
+        <li>Put an F#m chord on bar 21.</li>
+        <li>What's on the bass in bars 40 to 48?</li>
+        <li>Compare this chorus with the one in my other song.</li>
+      </ul></section>
+      <section><h3>Play and keep</h3><ul>
+        <li>Go to bar 13 and play.</li>
+        <li>Loop bars 5 to 12.</li>
+        <li>Play the loop seam.</li>
+        <li>Save a version called before drums.</li>
+        <li>Export tab and MusicXML, each part its own file.</li>
+      </ul></section>
+    </div>
+    <div class="feature" style="padding-top:0">
+      <div>
+        <div class="callout"><p><strong>Writing vs. learning.</strong> When you ask it to write or change something, it does that and only that: it never slips in a note or a chord you didn't ask for. In Learning mode, the default, it won't hand you the answers about a song you're studying. Ask what key bar 9 is in and you get a hint back; insist, or say you give up, and it tells you.</p></div>
+        <h3>What it needs</h3>
+        <ul>
+          <li><strong>Night Roll Web:</strong> a small model (0.4 to 4 GB) that downloads once and then runs on the iPad itself, if the iPad supports WebGPU (File &rsaquo; Settings &rsaquo; AI model &rsaquo; Test tells you). Or the address of an OpenAI-compatible server you run, such as LM Studio or Ollama on your computer.</li>
+          <li><strong>Night Roll (native):</strong> the song chat talks to a server you run, at an https address you enter in Settings &rsaquo; AI. Apple's on-device model, on iPads with Apple Intelligence, answers questions about the app but does not edit songs.</li>
+        </ul>
+        <p>Night Roll ships no AI key, runs no AI service and charges nothing for it. Until you connect a model, the AI panel has nothing to answer with; the rest of the app works the same. <a href="../guides/ai-setup/">Step-by-step AI setup</a></p>
+      </div>
+      <figure><div class="ipad"><img src="../img/shots/nr-06-ai-settings-1400.webp" srcset="../img/shots/nr-06-ai-settings-720.webp 720w, ../img/shots/nr-06-ai-settings-1400.webp 1400w" sizes="(min-width: 900px) 640px, 92vw" width="1400" height="1050" loading="lazy" decoding="async" alt="The AI settings sheet, where the user picks where the model runs and enters the address of their own model server"></div><figcaption>Settings &rsaquo; AI: pick where the model runs.</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -124,22 +210,9 @@
         <h3>Your own files in, scores and tab out</h3>
         <ul>
           <li>MIDI files (.mid, .midi, .kar, .rmi), audio files and SoundFont (.sf2) banks.</li>
-          <li>Chip-music sound files are read note by note and become songs you can study. Night Roll ships none of these files; you bring your own. <a href="../support/#import">Which formats?</a></li>
+          <li>Game-music files from your own collection: <a href="#game-music">see above</a>.</li>
           <li>Export the score as printable pages or PDF, MusicXML (opens in Guitar Pro and MuseScore) or text tab. The native app also exports MIDI.</li>
         </ul>
-      </div>
-      <figure><div class="ipad"><img src="../img/shots/nr-06-ai-settings-1400.webp" srcset="../img/shots/nr-06-ai-settings-720.webp 720w, ../img/shots/nr-06-ai-settings-1400.webp 1400w" sizes="(min-width: 900px) 640px, 92vw" width="1400" height="1050" loading="lazy" decoding="async" alt="The AI settings sheet, where the user enters the address of their own model server"></div><figcaption>The assistant connects to a model you choose. Nothing is connected until you set it up.</figcaption></figure>
-    </div>
-    <div class="feature flip">
-      <div>
-        <p class="band">An assistant you connect yourself</p>
-        <h3>Optional, and it gives hints first</h3>
-        <p>Ask about the song that is open. It gives hints first and does not name keys, chords or meters unless you ask.</p>
-        <ul>
-          <li><strong>Night Roll (native):</strong> Apple's on-device model on devices with Apple Intelligence, or a server address you enter.</li>
-          <li><strong>Night Roll Web:</strong> your own OpenAI-compatible server, or a small model that runs inside the app.</li>
-        </ul>
-        <p>Night Roll ships no AI key and runs no AI service.</p>
       </div>
       <div class="mini-grid" style="grid-template-columns:1fr">
         <div class="mini"><h3>Starter songs</h3><p>Bach's Prelude in C, Satie's Gymnop&eacute;die No. 1, Beethoven's F&uuml;r Elise and the first movement of the Moonlight Sonata, annotated as demo material.</p></div>
@@ -163,11 +236,12 @@
           <tr><th scope="row">Devices</th><td>iPad</td><td>iPad</td></tr>
           <tr><th scope="row">Requires</th><td>iPadOS 17 or later</td><td>iOS / iPadOS 15 or later</td></tr>
           <tr><th scope="row">Playback speed</th><td>50% to 150%</td><td>25% to 200%</td></tr>
+          <tr><th scope="row">Game-music import</th><td>NSF, GBS, SPC, PSF, PSF2, USF with chip sound; VGM/VGZ on instrument voices</td><td>The same, plus zip sets</td></tr>
           <tr><th scope="row">Audio import</th><td>wav, mp3, m4a, aif, flac</td><td>wav, aiff, mp3, m4a</td></tr>
           <tr><th scope="row">Export</th><td>PDF, MusicXML, text tab, MIDI; per part or one file, Letter or A4</td><td>Printable pages, MusicXML, text tab</td></tr>
           <tr><th scope="row">History</th><td>Save Version; restore any of the last 20</td><td>Undo history survives closing the app</td></tr>
-          <tr><th scope="row">AI assistant</th><td>Apple on-device model, or your server</td><td>Small in-app model, or your OpenAI-compatible server</td></tr>
-          <tr><th scope="row">Publishing</th><td>&mdash;</td><td>Optional, to your own GitHub repository with your own token</td></tr>
+          <tr><th scope="row">AI co-composer</th><td>Your own server (https); Apple's on-device model answers app questions</td><td>Small in-app model, or your own OpenAI-compatible server</td></tr>
+          <tr><th scope="row">Publishing</th><td colspan="2">Optional, to your own GitHub repository with your own token</td></tr>
           <tr><th scope="row">Account, ads, tracking</th><td>None</td><td>None</td></tr>
         </tbody>
       </table>
@@ -180,6 +254,14 @@
   <div class="wrap">
     <h2>Questions</h2>
     <div class="faq"><details><summary>Will Night Roll tell me what key a song is in?</summary><div><p>Not in Learning mode, which is the default. Night Roll is built for finding things out yourself: it shows notes, bars and beats, and leaves keys, chords and meters to you. Normal mode (in the View menu) shows estimates, clearly labelled, and never writes them into your annotations unless you tap.</p></div></details><details><summary>What can I open?</summary><div><p>Standard MIDI files, audio files, SoundFont banks and chip-music sound files you own. See <a href='../support/#import'>importing your files</a> for the full list.</p></div></details><details><summary>Does Night Roll come with music?</summary><div><p>Four public-domain piano pieces, annotated as demo material. Everything else is what you write or import. The app includes no game music and no third-party songs.</p></div></details><details><summary>Where are my songs saved?</summary><div><p>On your iPad, or in a folder you choose in Files. Annotations are saved beside the song.</p></div></details><details><summary>Do I need the AI assistant?</summary><div><p>No. It is off until you set it up, and the rest of the app needs no setup at all.</p></div></details><details><summary>Do I need both editions?</summary><div><p>No. They are separate purchases with the same core. Choose Night Roll for the native iPad app with PDF and MIDI export, or Night Roll Web for the same studio as the web version.</p></div></details></div>
+  </div>
+</section>
+
+<section class="section" id="guides">
+  <div class="wrap">
+    <div class="section-head"><p class="band">Guides</p><h2>Step by step</h2></div>
+    <ul class="guide-list"><li class="app-roll"><a href="../guides/night-roll-start/">Getting started</a></li><li class="app-roll"><a href="../guides/import-game-music/">Import your game music and MIDI</a></li><li class="app-roll"><a href="../guides/ai-setup/">Set up the AI</a></li><li class="app-roll"><a href="../guides/learning-mode/">Learning and Normal mode</a></li><li class="app-roll"><a href="../guides/files-and-backups/">Files and backups</a></li></ul>
+    <p style="margin-top:16px"><a href="../guides/">All guides</a></p>
   </div>
 </section>
 
@@ -204,6 +286,7 @@
     <div>
       <h2>Help</h2>
       <ul>
+        <li><a href="../guides/">Guides</a></li>
         <li><a href="../support/">Support</a></li>
         <li><a href="../support/#import">Importing your files</a></li>
         <li><a href="../privacy/">Privacy</a></li>
