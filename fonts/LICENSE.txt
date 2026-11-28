@@ -1,0 +1,8 @@
+Fonts in this folder are served from this site (no third-party requests).
+All three are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org):
+
+- Martian Mono (c) 2022 Evil Martians
+- Atkinson Hyperlegible (c) 2020 Braille Institute of America
+- Silkscreen (c) 2001 Jason Kottke
+
+Latin subsets as distributed by Google Fonts.
