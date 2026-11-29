@@ -31,6 +31,10 @@ described by file format only, with no links to file archives. Screenshots
 show public-domain starters or the apps' own exercises. Import examples use
 made-up file names ("My RPG (16-bit).zip"), never a real game's.
 
-The Retro Player screenshots predate the Up next tab and the removal of the
-Fall view; the Fall screenshot is no longer shown on the site but is still in
-`img/shots`, `press/screenshots` and the press-kit zip until new ones are made.
+Retro Player screenshots (2026-11-29) come from the store set in
+night-roll-daw `docs/store/retro/screenshots/` (iPhone 1320×2868, iPad
+2064×2752): `img/shots/rp-iphone-*-480.webp`, `rp-ipad-*-720.webp`, full PNGs
+in `press/screenshots/retro-player-{iphone,ipad}-*`. The songs on screen are
+made-up chip tunes written for the screenshots ("Crystal Caverns" and friends).
+The Library shot is left off the site: the app labels imported games with
+their console's name.
