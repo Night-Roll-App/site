@@ -8,6 +8,8 @@ Preview: `python3 -m http.server 8000` in this folder, open http://localhost:800
 
 - `index.html` home; `night-roll/`, `fretworks/`, `tuner/`, `retro-player/` app pages
 - `support/` (contact, FAQ, importing files), `privacy/`, `press/` (+ `press/night-roll-press-kit.zip`)
+- `guides/` step-by-step guides (`guides/import-game-music/` is the import guide with worked examples)
+- `help/` short FAQ pages, one per app (`help/night-roll/`, `help/retro-player/`, `help/fretworks/`, `help/tuner/`)
 - `img/icons` pixel icons (nearest-neighbour), `img/shots` web screenshots (WebP)
 - `press/icons`, `press/screenshots` full-size originals
 
@@ -26,4 +28,9 @@ the app's link (`grep -rn 'data-appstore="fretworks"'` finds them).
 
 No commercial game names, logos or game screenshots; chip-music support is
 described by file format only, with no links to file archives. Screenshots
-show public-domain starters or the apps' own exercises.
+show public-domain starters or the apps' own exercises. Import examples use
+made-up file names ("My RPG (16-bit).zip"), never a real game's.
+
+The Retro Player screenshots predate the Up next tab and the removal of the
+Fall view; the Fall screenshot is no longer shown on the site but is still in
+`img/shots`, `press/screenshots` and the press-kit zip until new ones are made.

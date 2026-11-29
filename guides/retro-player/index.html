@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Using the Retro Player &middot; Night Roll guides</title>
-<meta name="description" content="Import, the library, the queue, muting channels, loop count and fade, and the lock screen.">
+<meta name="description" content="Import, one album per game, Up next, muting channels, loop count and fade, and the lock screen.">
 <meta name="theme-color" content="#0D1120">
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock">
 <meta property="og:title" content="Using the Retro Player &middot; Night Roll guides">
-<meta property="og:description" content="Import, the library, the queue, muting channels, loop count and fade, and the lock screen.">
+<meta property="og:description" content="Import, one album per game, Up next, muting channels, loop count and fade, and the lock screen.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="../../favicon.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -32,7 +32,7 @@
 <li><a href="../../fretworks/">Fretworks</a></li>
 <li><a href="../../tuner/">Tuner</a></li>
 <li><a href="../../retro-player/">Retro Player</a></li>
-<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li><li><a href="../../help/">Help</a></li>
 <li><a href="../../support/">Support</a></li>
       </ul>
     </nav>
@@ -45,7 +45,7 @@
 <li><a href="../../fretworks/">Fretworks</a></li>
 <li><a href="../../tuner/">Tuner</a></li>
 <li><a href="../../retro-player/">Retro Player</a></li>
-<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li><li><a href="../../help/">Help</a></li>
 <li><a href="../../support/">Support</a></li>
         </ul>
       </nav>
@@ -58,36 +58,49 @@
   <div class="wrap">
     <p class="crumb"><a href="../">Guides</a> / Retro Player</p>
     <h1>Using the Retro Player</h1>
-    <p>Import, the library, the queue, muting channels, loop count and fade, and the lock screen.</p>
+    <p>Import, one album per game, Up next, muting channels, loop count and fade, and the lock screen.</p>
     <ul class="applies" aria-label="Applies to"><li>Retro Player</li></ul>
   </div>
 </section>
 
 <section class="section app-retro" style="padding-top:8px">
   <div class="wrap guide-body prose">
-    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#s0">The five tabs</a></li><li><a href="#s1">Import</a></li><li><a href="#s2">Watch it play</a></li><li><a href="#s3">Loops that end</a></li><li><a href="#s4">Background and lock screen</a></li></ul></nav>
+    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#s0">The five tabs</a></li><li><a href="#s1">Import: one album per game</a></li><li><a href="#up-next">Up next</a></li><li><a href="#s2">Watch it play</a></li><li><a href="#s3">Loops that end</a></li><li><a href="#s4">Background and lock screen</a></li></ul></nav>
 <h2 id="s0">The five tabs</h2>
 <ul>
-  <li><strong>Library:</strong> your imports by set, with a search for games and tracks and <span class="ui">Import files&hellip;</span>. To remove an item, tap its remove button, then tap again to confirm.</li>
-  <li><strong>Queue:</strong> what plays next. Shuffle, and repeat all, one or off.</li>
-  <li><strong>Tracks:</strong> every channel of the song playing. M mutes, S solos, the slider is that track's volume for this listen. Nothing changes the file.</li>
-  <li><strong>Settings:</strong> loop count and fade.</li>
+  <li><strong>Library:</strong> your games, each one an album with its tracks under it, a search for games and tracks, and <span class="ui">＋ Import files&hellip;</span>. To remove an item, tap its remove button, then tap again to confirm.</li>
+  <li><strong>Up next:</strong> the song that is playing, then what follows it. Tap the song title to open it.</li>
+  <li><strong>Tracks:</strong> titled with the song that is playing, it lists every channel. M mutes, S solos, the slider is that track's volume for this listen. Nothing changes the file.</li>
+  <li><strong>Settings:</strong> loop count, fade, speed and volume.</li>
   <li><strong>About:</strong> the app and its credits.</li>
 </ul>
 <figure><div class="ipad"><img src="../../img/shots/rp-932x430-settings.webp" width="941" height="435" loading="lazy" decoding="async" alt="The Settings tab in landscape: loop count and fade length"></div><figcaption>Settings: loop count and fade.</figcaption></figure>
-<h2 id="s1">Import</h2>
-<p>Tap <span class="ui">Import files&hellip;</span> in the Library, or share files to the app. Pick a file, a set's files together, or a zip with its playlist. <a href="../import-game-music/">What to pick for each format</a>.</p>
+<h2 id="s1">Import: one album per game</h2>
+<p>Tap <span class="ui">＋ Import files&hellip;</span> in the Library, or share files to the app. Pick a zip, or a set's files together; pick several zips and each game becomes its own album.</p>
+<ul>
+  <li><strong>One album per game.</strong> A zip is one album. An NSF or GBS file is one album. Loose one-song files are grouped by the game named inside them.</li>
+  <li><strong>Full screen on a phone.</strong> The import sheet lists every album and track with its state. <span class="ui">Close</span> keeps importing in the background; <span class="ui">Done</span> appears when everything is in.</li>
+  <li><strong>Playlists name the tracks.</strong> Pick an NSF's <code>.m3u</code> playlist with it, or import the <code>.m3u</code> on its own later to rename the album's tracks. NSFe files carry their own names.</li>
+</ul>
+<p><a href="../import-game-music/">Importing game music: every format, step by step, with examples</a>.</p>
+<h2 id="up-next">Up next</h2>
+<ul>
+  <li>Start a track, or tap a game's play button, and the rest of that game lines up behind it, so the music carries on.</li>
+  <li>Tap a track in the list to jump to it. Previous and next move through the list.</li>
+  <li><span class="ui">Clear</span> empties the list; the song that is playing keeps playing.</li>
+  <li>Shuffle mixes what is up next. Repeat cycles through repeat all, this song, and off.</li>
+</ul>
 <h2 id="s2">Watch it play</h2>
 <ul>
-  <li><strong>Roll</strong>: the piano roll with the playhead, each channel in its own color.</li>
-  <li><strong>Fall</strong>: notes drop onto the piano keys as they sound.</li>
-  <li><strong>Speed</strong>: the speedometer in the top row, 25% to 200%, pitch kept.</li>
+  <li><strong>The roll</strong>: the piano roll with the playhead, each channel in its own color.</li>
+  <li><strong>On a phone</strong>: turn it sideways and the notes fill the screen under one slim strip of controls. Upright, the title sits on top and the play controls at the bottom, with a thin line showing how far into the song you are.</li>
+  <li><strong>Speed</strong>: in the gear, 25% to 200%, pitch kept.</li>
 </ul>
 <h2 id="s3">Loops that end</h2>
 <p>Game music often loops forever. <strong>Loop count</strong> sets how many times a looping song plays before the next one (1, 2, 3 or forever), and <strong>Fade</strong> sets the seconds of fade-out.</p>
 <h2 id="s4">Background and lock screen</h2>
-<p>Music keeps playing when you leave the app or lock the screen. The lock screen, Control Center and headphone buttons play, pause and skip.</p>
-    <div class="guide-next"><a class="btn" href="../">All guides</a><a class="btn" href="../../support/">Support</a></div>
+<p>Music keeps playing when you leave the app or lock the screen. The lock screen shows the song's title, its length and how far in you are (a looping song counts every loop it will play), with play, pause and skip. Control Center and headphone buttons work too. Pause, then play, and the song carries on from where it stopped.</p>
+    <div class="guide-next"><a class="btn" href="../">All guides</a><a class="btn" href="../import-game-music/">Importing game music</a><a class="btn" href="../../help/retro-player/">Retro Player help</a><a class="btn" href="../../support/">Support</a></div>
   </div>
 </section>
 
@@ -112,7 +125,7 @@
     <div>
       <h2>Help</h2>
       <ul>
-        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../guides/">Guides</a></li><li><a href="../../help/">Help</a></li>
         <li><a href="../../support/">Support</a></li>
         <li><a href="../../support/#import">Importing your files</a></li>
         <li><a href="../../privacy/">Privacy</a></li>

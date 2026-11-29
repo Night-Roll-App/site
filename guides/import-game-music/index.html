@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Import your game music, MIDI and sounds &middot; Night Roll guides</title>
-<meta name="description" content="Bring in the game-music files you own, a whole set at a time, plus MIDI, SoundFont banks and audio. Night Roll and the Retro Player.">
+<title>Importing game music &middot; Night Roll guides</title>
+<meta name="description" content="Which game-music files work (NSF, NSFe, GBS, SPC, VGM, PSF, PSF2, USF, MIDI, zip), step by step on iPhone and iPad, with examples. Retro Player and Night Roll.">
 <meta name="theme-color" content="#0D1120">
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock">
-<meta property="og:title" content="Import your game music, MIDI and sounds &middot; Night Roll guides">
-<meta property="og:description" content="Bring in the game-music files you own, a whole set at a time, plus MIDI, SoundFont banks and audio. Night Roll and the Retro Player.">
+<meta property="og:title" content="Importing game music &middot; Night Roll guides">
+<meta property="og:description" content="Which game-music files work (NSF, NSFe, GBS, SPC, VGM, PSF, PSF2, USF, MIDI, zip), step by step on iPhone and iPad, with examples. Retro Player and Night Roll.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="../../favicon.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -32,7 +32,7 @@
 <li><a href="../../fretworks/">Fretworks</a></li>
 <li><a href="../../tuner/">Tuner</a></li>
 <li><a href="../../retro-player/">Retro Player</a></li>
-<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li><li><a href="../../help/">Help</a></li>
 <li><a href="../../support/">Support</a></li>
       </ul>
     </nav>
@@ -45,7 +45,7 @@
 <li><a href="../../fretworks/">Fretworks</a></li>
 <li><a href="../../tuner/">Tuner</a></li>
 <li><a href="../../retro-player/">Retro Player</a></li>
-<li><a href="../../guides/" aria-current="page">Guides</a></li>
+<li><a href="../../guides/" aria-current="page">Guides</a></li><li><a href="../../help/">Help</a></li>
 <li><a href="../../support/">Support</a></li>
         </ul>
       </nav>
@@ -54,59 +54,114 @@
 </header>
 <main id="main">
 
-<section class="roll page-head app-roll">
+<section class="roll page-head app-retro">
   <div class="wrap">
-    <p class="crumb"><a href="../">Guides</a> / Night Roll</p>
-    <h1>Import your game music, MIDI and sounds</h1>
-    <p>Bring in the game-music files you own, a whole set at a time, plus MIDI, SoundFont banks and audio. Night Roll and the Retro Player.</p>
-    <ul class="applies" aria-label="Applies to"><li>Night Roll</li><li>Night Roll Web</li><li>Retro Player</li></ul>
+    <p class="crumb"><a href="../">Guides</a> / Game music</p>
+    <h1>Importing game music</h1>
+    <p>Which files work, how to bring them in on an iPhone or iPad, and worked examples: a zip becomes one album, a playlist gives the tracks their names.</p>
+    <ul class="applies" aria-label="Applies to"><li>Retro Player</li><li>Night Roll</li><li>Night Roll Web</li></ul>
   </div>
 </section>
 
-<section class="section app-roll" style="padding-top:8px">
+<section class="section app-retro" style="padding-top:8px">
   <div class="wrap guide-body prose">
-    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#s0">Get the files onto your iPad</a></li><li><a href="#s1">What to pick for each format</a></li><li><a href="#s2">Night Roll: import</a></li><li><a href="#s3">Retro Player: import</a></li><li><a href="#s4">Fretworks: songs to practise</a></li></ul></nav>
-<h2 id="s0">Get the files onto your iPad</h2>
-<p>Night Roll and the Retro Player read files from the Files app: <strong>On My iPad</strong>, iCloud Drive, a USB drive, or any storage provider that shows in Files. AirDrop and the share sheet work too. Keep a set's files together in one folder.</p>
-<div class="callout"><p><strong>Files you own.</strong> The apps include no game music and link to no file archives. Import your own collection, homebrew releases, or music you wrote.</p></div>
-<h2 id="s1">What to pick for each format</h2>
+    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#files">Which files work</a></li><li><a href="#phone">Step by step on iPhone and iPad</a></li><li><a href="#examples">Examples</a></li><li><a href="#names">Track names and playlists</a></li><li><a href="#night-roll">Night Roll: import to study and edit</a></li><li><a href="#where">Where the files come from</a></li><li><a href="#trouble">If something goes wrong</a></li><li><a href="#other">MIDI, SoundFonts, audio, Fretworks</a></li></ul></nav>
+
+<h2 id="files">Which files work</h2>
+<p>Game music is passed around as small files that hold the notes and the instrument data, not a recording. The apps play them through emulation of the original sound chips, so every channel can be shown, muted and soloed.</p>
 <div class="table-scroll"><table class="specs">
   <thead><tr><th scope="col">Format</th><th scope="col">Era</th><th scope="col">Pick</th></tr></thead>
   <tbody>
-    <tr><th scope="row">NSF</th><td>8-bit home console</td><td>The <code>.nsf</code>, plus its <code>.m3u</code> playlist if it has one (it names the tracks)</td></tr>
+    <tr><th scope="row">NSF</th><td>8-bit home console</td><td>The <code>.nsf</code> (one file holds the whole game), plus its <code>.m3u</code> playlist if it has one: it names the tracks</td></tr>
+    <tr><th scope="row">NSFe</th><td>8-bit home console</td><td>The <code>.nsfe</code> on its own. It carries its own track names, lengths and order. Retro Player</td></tr>
     <tr><th scope="row">GBS</th><td>8-bit handheld</td><td>The <code>.gbs</code>, plus its <code>.m3u</code></td></tr>
-    <tr><th scope="row">SPC</th><td>16-bit home console</td><td>Every <code>.spc</code> of the set, picked together</td></tr>
-    <tr><th scope="row">VGM</th><td>8- and 16-bit chips</td><td><code>.vgm</code> or <code>.vgz</code>. Read note by note; plays on instrument voices</td></tr>
-    <tr><th scope="row">PSF</th><td>32-bit era</td><td>Every <code>.minipsf</code> plus the one <code>.psflib</code>, picked together</td></tr>
+    <tr><th scope="row">SPC</th><td>16-bit home console</td><td>Every <code>.spc</code> of the game, picked together or as one <code>.zip</code> (one file per song)</td></tr>
+    <tr><th scope="row">VGM</th><td>8- and 16-bit chips</td><td><code>.vgm</code> or <code>.vgz</code>. Read note by note; plays on instrument voices, not chip sound</td></tr>
+    <tr><th scope="row">PSF</th><td>32-bit era</td><td>Every <code>.minipsf</code> plus the one <code>.psflib</code>, picked together or zipped. A full <code>.psf</code> works alone</td></tr>
     <tr><th scope="row">USF</th><td>64-bit era</td><td>Every <code>.miniusf</code> plus the one <code>.usflib</code></td></tr>
     <tr><th scope="row">PSF2</th><td>The generation after</td><td>Every <code>.minipsf2</code> / <code>.psf2</code> plus the one <code>.psf2lib</code></td></tr>
     <tr><th scope="row">MIDI</th><td>Any</td><td><code>.mid</code>, <code>.midi</code>, <code>.smf</code>, <code>.kar</code>, <code>.rmi</code>, one or many</td></tr>
+    <tr><th scope="row">ZIP</th><td>Any of the above</td><td>A <code>.zip</code> of a set, with its playlist and library files inside. Retro Player and Night Roll Web</td></tr>
   </tbody>
 </table></div>
-<p>A playlist picked on its own later names the tracks of a set you already imported.</p>
-<p><strong>Refused, with the reason named:</strong> an 8-bit file whose music needs an extra sound chip from the cartridge (the app names the chip), and a PSF2 set that holds only streamed audio rather than notes.</p>
-<h2 id="s2">Night Roll: import</h2>
+<div class="callout"><p><strong>The one rule:</strong> keep a game's files together. A small <code>.minipsf</code> or <code>.miniusf</code> is only a pointer; it plays with the library file that came beside it. The zip a set came in already has everything, so import the zip as it is.</p></div>
+
+<h2 id="phone">Step by step on iPhone and iPad</h2>
+<p>These steps are for the Retro Player. <a href="#night-roll">Night Roll's are below</a>.</p>
+<ol class="steps">
+  <li><strong>Put the files in the Files app.</strong> iCloud Drive is the easy way: drop them into a folder on your computer (call it Game Music) and it shows up on the iPhone. <em>On My iPhone</em>, a USB drive, AirDrop or any storage app that appears in Files works too. Leave zips zipped.</li>
+  <li><strong>Open the Library</strong> in Retro Player and tap <span class="ui">＋ Import files&hellip;</span>.</li>
+  <li><strong>Pick a zip, or the files of a set.</strong> The Files picker opens. Tap one zip to import it. To pick several files or several zips, tap <span class="ui">Select</span> (on an iPhone it is under the &hellip; button at the top), tick them, then tap <span class="ui">Open</span>.</li>
+  <li><strong>Watch the import sheet.</strong> On a phone it takes the whole screen. Each game is listed as an album and each track is one line with its state: a spinner while it is read, &#10003; done, &#9888; with a count when it has warnings, &#10007; failed. The header shows how far the whole run is.</li>
+  <li><strong>Close whenever you like.</strong> <span class="ui">Close</span> keeps importing in the background, and tracks that are already in can be played. <span class="ui">Done</span> appears when everything has landed.</li>
+  <li><strong>Play.</strong> Each game is an album in the Library with its tracks under it. Tap a track; the rest of the game lines up behind it as Up next.</li>
+</ol>
+<p>You can also start from the other side: in Files, hold a file, tap <span class="ui">Share</span> and choose Retro Player.</p>
+<p>A long soundtrack takes a while, because every song is played through the sound-chip emulation once to read its notes and find its loop. A large set can run for several minutes; keep the app open or come back to it.</p>
+
+<h2 id="examples">Examples</h2>
+<p>The file names below are made up. Yours will carry the name of your game.</p>
+<div class="table-scroll"><table class="specs">
+  <thead><tr><th scope="col">You pick</th><th scope="col">You get</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><code>My RPG (16-bit).zip</code><br>a zip of 60 <code>.spc</code> files</th><td><strong>One album</strong> for the game, 60 tracks, named from the tags inside each file.</td></tr>
+    <tr><th scope="row"><code>My Platformer.nsf</code><br>+ <code>My Platformer.m3u</code></th><td><strong>One album</strong> with every track <strong>named and in order</strong>, from the playlist.</td></tr>
+    <tr><th scope="row"><code>My Platformer.nsf</code> alone</th><td>One album; the tracks have <strong>numbers</strong>. Add the <code>.m3u</code> later to name them (<a href="#names">below</a>).</td></tr>
+    <tr><th scope="row"><code>My Platformer.nsfe</code></th><td>One album, named tracks. An NSFe has its names built in.</td></tr>
+    <tr><th scope="row"><code>My RPG.zip</code> and <code>My Sequel.zip</code>,<br>picked together</th><td><strong>Two albums</strong>, imported one after the other. Two zips never merge.</td></tr>
+    <tr><th scope="row">A folder of loose <code>.spc</code> files from two games</th><td><strong>Two albums.</strong> Loose one-song files are grouped by the game named inside them.</td></tr>
+    <tr><th scope="row">40 <code>.minipsf</code> files<br>+ <code>My Racer.psflib</code></th><td>One album of 40 tracks. Leave the <code>.psflib</code> out and none of them can play.</td></tr>
+    <tr><th scope="row">A zip with <code>Disc 1</code> and <code>Disc 2</code> folders of one game</th><td>One album; the discs stay together.</td></tr>
+    <tr><th scope="row"><code>song.mid</code></th><td>One song, played on instrument voices.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="names">Track names and playlists</h2>
+<p>An <code>.nsf</code> or <code>.gbs</code> file holds a whole game's music but usually not the names of the tracks. Those live in a small text playlist beside it, ending in <code>.m3u</code>.</p>
+<ul>
+  <li><strong>Pick the playlist with the music.</strong> Select the <code>.nsf</code> and its <code>.m3u</code> together, or import the zip that holds both. The tracks arrive with their names, in the playlist's order.</li>
+  <li><strong>Forgot it?</strong> Import the <code>.m3u</code> on its own afterwards. It renames the tracks of the album you already imported.</li>
+  <li><strong>NSFe</strong> files need no playlist.</li>
+  <li><strong>SPC, PSF and USF</strong> files are one song each and carry their own title and game name.</li>
+</ul>
+
+<h2 id="night-roll">Night Roll: import to study and edit</h2>
+<p>Night Roll reads the same files, and each song becomes a piano roll you can loop, slow down, annotate and edit, one track per sound channel.</p>
 <ol class="steps">
   <li>Open <span class="ui">File &rsaquo; Import&hellip;</span>. One screen lists every format with what it needs.</li>
   <li>Tap <span class="ui">Choose files&hellip;</span> and pick the set's files together (select several in the picker). Night Roll Web also takes a <code>.zip</code> of a set.</li>
   <li>A capture runs for each track: it plays the file through the sound-chip emulation, writes every channel as its own track, finds the loop and trims it, and fits the tempo. It keeps running if you close the panel.</li>
-  <li>The tracks land as a local album named for the set. Audition and rename each one.</li>
+  <li>The tracks land as a local album named for the game. Audition and rename each one.</li>
   <li>Press <span class="ui">Play</span>. Use the <span class="ui">Chip | MIDI</span> switch to hear the original chip voices or instrument voices.</li>
 </ol>
 <figure><div class="ipad"><img src="../../img/shots/nr-blades-roll-1269.webp" srcset="../../img/shots/nr-blades-roll-720.webp 720w, ../../img/shots/nr-blades-roll-1269.webp 1269w" sizes="(min-width: 900px) 640px, 92vw" width="1269" height="952" loading="lazy" decoding="async" alt="A song in Night Roll with six tracks named pulse1, pulse2, triangle, drums, pulse2.1 and pulse1.1, each a different color"></div><figcaption>Each channel is its own track. Shown: an original song by Josh Cough.</figcaption></figure>
-<p><strong>MIDI</strong> asks where it belongs: <em>Keep local</em> (this iPad only) or <em>Create album</em> for several at once.</p>
-<p><strong>SoundFont (.sf2):</strong> one bank; its presets become voices you can give any track.</p>
-<p><strong>Audio</strong> (.wav, .mp3, .m4a, .aif; Night Roll also .flac): becomes a new song at 4/4, 120 BPM, with empty tracks to write against.</p>
-<h2 id="s3">Retro Player: import</h2>
-<ol class="steps">
-  <li>Open the <strong>Library</strong> tab and tap <span class="ui">Import files&hellip;</span>, or share files to the Retro Player from another app.</li>
-  <li>Pick a file, a set's files together, or a <code>.zip</code> of a set with its playlist.</li>
-  <li>The set appears in the Library with its tracks named and in order. Tap a track to play.</li>
-</ol>
-<p><a href="../retro-player/">More about the Retro Player</a></p>
-<h2 id="s4">Fretworks: songs to practise</h2>
-<p>Fretworks imports MIDI, MusicXML (<code>.musicxml</code>, <code>.mxl</code>), Guitar Pro (<code>.gp</code>, <code>.gp5</code>), guitar-arrangement <code>.xml</code>, <code>.psarc</code> song archives and text tab. Open the file in Fretworks from Files or the share sheet, or use <span class="ui">Import music&hellip;</span> in Exercises or Settings. <a href="../fretworks-start/#s6">Practising a song</a>.</p>
-    <div class="guide-next"><a class="btn" href="../">All guides</a><a class="btn" href="../night-roll-start/">Getting started with Night Roll</a><a class="btn" href="../learning-mode/">Learning mode and Normal mode</a><a class="btn" href="../../support/">Support</a></div>
+
+<h2 id="where">Where the files come from</h2>
+<p>The apps include no game music, have no catalog or downloads, and link to no file archives. What you import is yours to bring:</p>
+<ul>
+  <li><strong>Your own games.</strong> Cartridge and disc dumpers copy a game you own to your computer, and free tools pull the music out of that copy into the formats above.</li>
+  <li><strong>Music that is shared by its authors.</strong> Homebrew games, new chiptune albums and tracker musicians often publish their work in these formats, free to download.</li>
+  <li><strong>Music you write.</strong> Chip trackers export NSF, GBS, SPC and VGM files; anything that writes MIDI works too.</li>
+  <li><strong>Collections you already have.</strong> These formats have been kept by game-music preservation projects for decades. If you have sets from one, they import as they are.</li>
+</ul>
+<div class="callout"><p><strong>Use music you have the right to play.</strong> Copyright in a game's soundtrack belongs to its owners, and the rules on personal copies differ by country. We can't tell you what is allowed where you live, and we don't link to downloads.</p></div>
+
+<h2 id="trouble">If something goes wrong</h2>
+<ul>
+  <li><strong>&ldquo;Expansion sound chip &hellip; not supported.&rdquo;</strong> Some 8-bit cartridges carried an extra sound chip. The app names the chip and refuses the file instead of playing it with voices missing.</li>
+  <li><strong>&ldquo;This is streamed audio, not note data.&rdquo;</strong> Some PSF2 sets hold recordings, not notes. There is nothing to show on a piano roll.</li>
+  <li><strong>Every track of a set failed.</strong> The library file (<code>.psflib</code>, <code>.psf2lib</code>, <code>.usflib</code>) was probably left out. Pick it together with the songs, or import the original zip.</li>
+  <li><strong>The file is greyed out in the picker.</strong> Check its extension. A <code>.7z</code> or <code>.rar</code> archive has to be unpacked on a computer first; then import the files, or zip them as a <code>.zip</code>.</li>
+  <li><strong>A track has a &#9888;.</strong> It imported; tap <span class="ui">&hellip;</span> on its line for the details, and to capture it again.</li>
+</ul>
+<p>Still stuck? Email <a href="mailto:nightrollapp@gmail.com?subject=Import%20problem">nightrollapp@gmail.com</a> with the file's extension, its size and the message the app showed. Please don't attach copyrighted music.</p>
+
+<h2 id="other">MIDI, SoundFonts, audio, Fretworks</h2>
+<p><strong>MIDI in Night Roll</strong> asks where it belongs: <em>Keep local</em> (this iPad only) or <em>Create album</em> for several at once.</p>
+<p><strong>SoundFont (.sf2):</strong> one bank; its presets become voices you can give any track in Night Roll.</p>
+<p><strong>Audio</strong> (.wav, .mp3, .m4a, .aif; Night Roll also .flac): becomes a new song in Night Roll at 4/4, 120 BPM, with empty tracks to write against.</p>
+<p><strong>Fretworks</strong> imports MIDI, MusicXML (<code>.musicxml</code>, <code>.mxl</code>), Guitar Pro (<code>.gp</code>, <code>.gp5</code>) and text tab. Open the file in Fretworks from Files or the share sheet, or use <span class="ui">Import music&hellip;</span> in Exercises or Settings. <a href="../fretworks-start/#s6">Practising a song</a>.</p>
+    <div class="guide-next"><a class="btn" href="../">All guides</a><a class="btn" href="../retro-player/">Using the Retro Player</a><a class="btn" href="../../help/retro-player/">Retro Player help</a><a class="btn" href="../night-roll-start/">Getting started with Night Roll</a><a class="btn" href="../../support/">Support</a></div>
   </div>
 </section>
 
@@ -131,7 +186,7 @@
     <div>
       <h2>Help</h2>
       <ul>
-        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../guides/">Guides</a></li><li><a href="../../help/">Help</a></li>
         <li><a href="../../support/">Support</a></li>
         <li><a href="../../support/#import">Importing your files</a></li>
         <li><a href="../../privacy/">Privacy</a></li>

@@ -32,7 +32,7 @@
 <li><a href="../fretworks/">Fretworks</a></li>
 <li><a href="../tuner/">Tuner</a></li>
 <li><a href="../retro-player/" aria-current="page">Retro Player</a></li>
-<li><a href="../guides/">Guides</a></li>
+<li><a href="../guides/">Guides</a></li><li><a href="../help/">Help</a></li>
 <li><a href="../support/">Support</a></li>
       </ul>
     </nav>
@@ -45,7 +45,7 @@
 <li><a href="../fretworks/">Fretworks</a></li>
 <li><a href="../tuner/">Tuner</a></li>
 <li><a href="../retro-player/" aria-current="page">Retro Player</a></li>
-<li><a href="../guides/">Guides</a></li>
+<li><a href="../guides/">Guides</a></li><li><a href="../help/">Help</a></li>
 <li><a href="../support/">Support</a></li>
         </ul>
       </nav>
@@ -68,7 +68,7 @@
     </div>
     <div class="phones">
       <div class="phone"><img src="../img/shots/rp-390x844-roll-spoony.webp" width="393" height="847" loading="eager" decoding="async" alt="Retro Player on iPhone playing a public-domain starter on the piano roll, tracks in different colors under section and chord bands"></div>
-      <div class="phone"><img src="../img/shots/rp-430x932-fall.webp" width="434" height="942" loading="eager" decoding="async" alt="Fall view on iPhone: notes drop onto a piano keyboard as they sound"></div>
+      <div class="phone"><img src="../img/shots/rp-390x844-library.webp" width="393" height="847" loading="eager" decoding="async" alt="The Library on iPhone with a search field, an Import files button and the four public-domain starters"></div>
     </div>
   </div>
 </section>
@@ -78,10 +78,10 @@
     <div class="section-head">
       <p class="band">Bring in your own game music</p>
       <h2>The files you own, played with the original chip sound</h2>
-      <p>Import from Files or share from any app. A single file, a whole set, or a zip with its playlist: the set lands in your library with its tracks named and in order.</p>
+      <p>Import from Files or share from any app. A single file, a whole set, or a zip with its playlist: each game lands in your library as its own album, with its tracks named and in order. <a href="../guides/import-game-music/">Step by step, with examples</a></p>
     </div>
     <ul class="fmt-grid" aria-label="File formats Retro Player plays">
-      <li><b>NSF</b><span>8-bit home console</span><small>.nsf</small></li>
+      <li><b>NSF</b><span>8-bit home console</span><small>.nsf .nsfe (+ .m3u)</small></li>
       <li><b>GBS</b><span>8-bit handheld</span><small>.gbs</small></li>
       <li><b>VGM</b><span>8- and 16-bit sound chips</span><small>.vgm .vgz &middot; plays on instrument voices</small></li>
       <li><b>SPC</b><span>16-bit home console</span><small>.spc</small></li>
@@ -96,10 +96,12 @@
           <li><strong>Every channel, its own track.</strong> Each sound channel scrolls by in its own color on the piano roll.</li>
           <li><strong>The original sound.</strong> NSF, GBS, SPC, PSF, PSF2 and USF play through our own emulation of the original sound chips. VGM files play on instrument voices.</li>
           <li><strong>Mute, solo, turn it down.</strong> Hear what's underneath the melody, solo the bass line. Nothing you do changes the file.</li>
-          <li><strong>Keeps playing.</strong> Background playback, lock-screen and headphone controls.</li>
+          <li><strong>One album per game.</strong> Pick several zips at once and each game becomes its own album. On a phone the import list takes the whole screen; close it and the import keeps going.</li>
+          <li><strong>Playlists name the tracks.</strong> Pick an NSF's .m3u with it, or add the .m3u later to rename an album you already imported. NSFe files carry their own names.</li>
+          <li><strong>Keeps playing.</strong> Start a track and the rest of the game lines up behind it. Background playback, with the title, length and progress on the lock screen.</li>
           <li><strong>Loops that end.</strong> Choose how many times a looping song plays (1, 2, 3 or forever) and how long it fades.</li>
         </ul>
-        <div class="callout" style="--app:var(--c-retro)"><p><strong>Files you own.</strong> Retro Player includes no game music, has no catalog or store, and links to no file archives. <a href="../support/#import">Import tips</a></p></div>
+        <div class="callout" style="--app:var(--c-retro)"><p><strong>Files you own.</strong> Retro Player includes no game music, has no catalog or store, and links to no file archives. <a href="../guides/import-game-music/">How to import</a></p></div>
       </div>
       <figure><div class="ipad"><img src="../img/shots/rp-932x430-settings.webp" width="941" height="435" loading="lazy" alt="The Settings tab in landscape: loop count and fade length"></div><figcaption>Settings: loop count and fade.</figcaption></figure>
     </div>
@@ -111,10 +113,10 @@
     <div class="feature">
       <div>
         <p class="band">See it play</p>
-        <h3>Roll and Fall</h3>
+        <h3>The piano roll, front and center</h3>
         <ul>
           <li>Each track in its own color, with a playhead that follows the song.</li>
-          <li>Fall view drops notes onto a keyboard as they sound.</li>
+          <li>Turn a phone sideways and the notes fill the screen under one slim strip of controls.</li>
           <li>Speed from 25% to 200% with the pitch kept.</li>
         </ul>
       </div>
@@ -123,17 +125,17 @@
     <div class="feature flip">
       <div>
         <p class="band">Listen your way</p>
-        <h3>A library, a queue, and every track under your thumb</h3>
+        <h3>A library, Up next, and every track under your thumb</h3>
         <ul>
-          <li>Library of your imports, organized by set, with search.</li>
-          <li>Queue, shuffle, repeat all or one.</li>
+          <li>Library of your imports, one album per game, with search.</li>
+          <li>Up next: start a track and the rest of its game follows. Tap one to jump to it, or Clear the list.</li>
+          <li>Shuffle, repeat all or one.</li>
           <li>Loop count (1, 2, 3 or forever) and fade length for songs that loop.</li>
-          <li>Per-track mute, solo and volume.</li>
-          <li>Background playback, lock-screen and headphone controls.</li>
+          <li>Tracks, titled with the song that is playing: mute, solo and volume for each channel.</li>
+          <li>Lock screen: title, length and progress, with play, pause and skip. Pause resumes where it stopped. Headphone buttons work too.</li>
         </ul>
       </div>
       <div class="phones">
-        <div class="phone"><img src="../img/shots/rp-390x844-library.webp" width="393" height="847" loading="lazy" decoding="async" alt="The Library tab with a search field, an Import files button and the four public-domain starters"></div>
         <div class="phone"><img src="../img/shots/rp-390x844-tracks.webp" width="393" height="847" loading="lazy" decoding="async" alt="The Tracks tab: melody, chords and bass, each with mute, solo and a volume slider"></div>
       </div>
     </div>
@@ -166,7 +168,7 @@
       </div>
       <div>
         <h2>Questions</h2>
-        <div class="faq"><details><summary>Where does the music come from?</summary><div><p>From you. Retro Player has no store, catalog or browser, and ships only four public-domain piano pieces. Import files you made or have the right to use, from Files or the share sheet.</p></div></details><details><summary>Does muting a track change my file?</summary><div><p>No. Mute, solo and volume apply to what you are hearing right now. The file is never changed.</p></div></details><details><summary>Some files came as a set with a playlist.</summary><div><p>Import the zip as it is. The player expands it, keeps the set together, and uses its .m3u playlist to name the tracks.</p></div></details><details><summary>Is this the same as Night Roll?</summary><div><p>No. Night Roll is a music editor for study, writing and export. Retro Player only listens, and it runs on iPhone too.</p></div></details></div>
+        <div class="faq"><details><summary>Where does the music come from?</summary><div><p>From you. Retro Player has no store, catalog or browser, and ships only four public-domain piano pieces. Import files you made or have the right to use, from Files or the share sheet.</p></div></details><details><summary>Does muting a track change my file?</summary><div><p>No. Mute, solo and volume apply to what you are hearing right now. The file is never changed.</p></div></details><details><summary>Some files came as a set with a playlist.</summary><div><p>Import the zip as it is. The player expands it, keeps the game together as one album, and uses its .m3u playlist to name the tracks.</p></div></details><details><summary>My tracks have numbers instead of names.</summary><div><p>Import the game's .m3u playlist on its own and it renames the tracks of the album you already have. <a href="../guides/import-game-music/#names">Track names and playlists</a></p></div></details><details><summary>What plays after this song?</summary><div><p>The rest of the game, as Up next. Tap the song title to see the list, jump to a track, or clear it.</p></div></details><details><summary>Is this the same as Night Roll?</summary><div><p>No. Night Roll is a music editor for study, writing and export. Retro Player only listens, and it runs on iPhone too.</p></div></details></div>
       </div>
     </div>
   </div>
@@ -175,7 +177,7 @@
 <section class="section" id="guides">
   <div class="wrap">
     <div class="section-head"><p class="band">Guides</p><h2>Step by step</h2></div>
-    <ul class="guide-list"><li class="app-retro"><a href="../guides/retro-player/">Using the Retro Player</a></li><li class="app-retro"><a href="../guides/import-game-music/">What to pick for each format</a></li><li class="app-retro"><a href="../guides/files-and-backups/">Files and backups</a></li></ul>
+    <ul class="guide-list"><li class="app-retro"><a href="../guides/retro-player/">Using the Retro Player</a></li><li class="app-retro"><a href="../guides/import-game-music/">Importing game music, with examples</a></li><li class="app-retro"><a href="../help/retro-player/">Retro Player help</a></li><li class="app-retro"><a href="../guides/files-and-backups/">Files and backups</a></li></ul>
     <p style="margin-top:16px"><a href="../guides/">All guides</a></p>
   </div>
 </section>
@@ -201,7 +203,7 @@
     <div>
       <h2>Help</h2>
       <ul>
-        <li><a href="../guides/">Guides</a></li>
+        <li><a href="../guides/">Guides</a></li><li><a href="../help/">Help</a></li>
         <li><a href="../support/">Support</a></li>
         <li><a href="../support/#import">Importing your files</a></li>
         <li><a href="../privacy/">Privacy</a></li>
