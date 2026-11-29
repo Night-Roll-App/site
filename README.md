@@ -19,10 +19,8 @@ it at any depth), so it assumes the site is deployed at a domain root.
 
 ## Placeholders
 
-App Store buttons are placeholders: every one is an
-`<a class="store" data-appstore="<app>" aria-disabled="true">` with no href.
-When an app is approved, replace each with Apple's official badge artwork and
-the app's link (`grep -rn 'data-appstore="fretworks"'` finds them).
+App Store buttons are Apple's official black badge (`img/app-store-badge.svg`) linking to
+`https://apps.apple.com/app/id<ID>`: `<a class="store-badge" href="...">`.
 
 ## Content rules
 
