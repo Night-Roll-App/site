@@ -165,7 +165,7 @@ code, kbd { font: 0.85em var(--mono); background: var(--panel); border: 1px soli
 .price { font: 400 0.8rem var(--pixel); color: var(--bg); background: var(--app); padding: 3px 8px 4px; border-radius: 4px; letter-spacing: 0.04em; white-space: nowrap; }
 .tag { font: 600 0.68rem var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--app); border: 1px solid color-mix(in srgb, var(--app) 60%, transparent); padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
 
-/* App Store badge placeholder. Swap for Apple's official badge artwork + link once each app is live
+/* Apple official App Store badge (img/app-store-badge.svg); .store is the old text placeholder
    (search the site for data-appstore). */
 .store { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 7px 14px 7px 12px; border-radius: 10px; background: #000; border: 1px solid #A6A6A6; color: #fff; text-decoration: none; line-height: 1.1; }
 .store svg { width: 20px; height: 24px; flex: none; fill: currentColor; }
@@ -173,6 +173,8 @@ code, kbd { font: 0.85em var(--mono); background: var(--panel); border: 1px soli
 .store strong { display: block; font: 700 1rem var(--sans); }
 .store[aria-disabled="true"] { cursor: default; opacity: 0.92; }
 .store[aria-disabled="true"]:hover { color: #fff; }
+.store-badge { display: inline-block; line-height: 0; border-radius: 8px; }
+.store-badge img { display: block; height: 44px; width: auto; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font: 600 0.85rem var(--mono); letter-spacing: 0.02em; text-decoration: none; border: 1px solid var(--grid); color: var(--text-strong); background: var(--panel); }
 .btn:hover { border-color: var(--accent); color: var(--text-strong); }
