@@ -72,9 +72,9 @@
 <div class="table-scroll"><table class="specs">
   <thead><tr><th scope="col">Format</th><th scope="col">Era</th><th scope="col">Pick</th></tr></thead>
   <tbody>
-    <tr><th scope="row">NSF</th><td>8-bit home console</td><td>The <code>.nsf</code> (one file holds the whole game), plus its <code>.m3u</code> playlist if it has one: it names the tracks</td></tr>
+    <tr><th scope="row">NSF</th><td>8-bit home console</td><td>The <code>.nsf</code> (one file holds the whole game), plus its <code>.m3u</code> playlist (needed, or the tracks show as numbers)</td></tr>
     <tr><th scope="row">NSFe</th><td>8-bit home console</td><td>The <code>.nsfe</code> on its own. It carries its own track names, lengths and order. Retro Player</td></tr>
-    <tr><th scope="row">GBS</th><td>8-bit handheld</td><td>The <code>.gbs</code>, plus its <code>.m3u</code></td></tr>
+    <tr><th scope="row">GBS</th><td>8-bit handheld</td><td>The <code>.gbs</code>, plus its <code>.m3u</code> playlist (needed, or the tracks show as numbers)</td></tr>
     <tr><th scope="row">SPC</th><td>16-bit home console</td><td>Every <code>.spc</code> of the game, picked together or as one <code>.zip</code> (one file per song)</td></tr>
     <tr><th scope="row">VGM</th><td>8- and 16-bit chips</td><td><code>.vgm</code> or <code>.vgz</code>. Read note by note; plays on instrument voices, not chip sound</td></tr>
     <tr><th scope="row">PSF</th><td>32-bit era</td><td>Every <code>.minipsf</code> plus the one <code>.psflib</code>, picked together or zipped. A full <code>.psf</code> works alone</td></tr>
@@ -117,7 +117,7 @@
 </table></div>
 
 <h2 id="names">Track names and playlists</h2>
-<p>An <code>.nsf</code> or <code>.gbs</code> file holds a whole game's music but usually not the names of the tracks. Those live in a small text playlist beside it, ending in <code>.m3u</code>.</p>
+<p>NES (<code>.nsf</code>) and Game Boy (<code>.gbs</code>) files don't contain track names. Keep the <code>.m3u</code> playlist that comes with them and import it together (or import the zip as is). Without it, tracks show as numbers.</p>
 <ul>
   <li><strong>Pick the playlist with the music.</strong> Select the <code>.nsf</code> and its <code>.m3u</code> together, or import the zip that holds both. The tracks arrive with their names, in the playlist's order.</li>
   <li><strong>Forgot it?</strong> Import the <code>.m3u</code> on its own afterwards. It renames the tracks of the album you already imported.</li>
