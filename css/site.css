@@ -318,6 +318,9 @@ h1, h2, h3, .nav a, .menu a, .menu summary, .card .meta, .band, .btn, .facts li,
 .fmt-grid b { display: block; font: 700 1.15rem/1.2 var(--mono); font-stretch: 87.5%; color: var(--text-strong); }
 .fmt-grid span { display: block; font-size: 0.9rem; color: var(--text); margin-top: 2px; }
 .fmt-grid small { display: block; font: 0.72rem/1.4 var(--mono); color: var(--dim); margin-top: 6px; }
+.fmt-grid.systems b { font-size: 1rem; overflow-wrap: anywhere; }
+.fmt-grid.systems small { overflow-wrap: anywhere; }
+.grid-title { font: 600 0.72rem var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); margin: 0 0 10px; }
 .lead-section { border-bottom: 1px solid var(--grid-soft); }
 .lead-section .section-head { max-width: 70ch; }
 .lead-section .section-head p { color: var(--text); font-size: 1.08rem; }
