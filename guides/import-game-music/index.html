@@ -65,7 +65,7 @@
 
 <section class="section app-retro" style="padding-top:8px">
   <div class="wrap guide-body prose">
-    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#files">Which files work</a></li><li><a href="#phone">Step by step on iPhone and iPad</a></li><li><a href="#examples">Examples</a></li><li><a href="#names">Track names and playlists</a></li><li><a href="#night-roll">Night Roll: import to study and edit</a></li><li><a href="#where">Where the files come from</a></li><li><a href="#trouble">If something goes wrong</a></li><li><a href="#other">MIDI, SoundFonts, audio, Fretworks</a></li></ul></nav>
+    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#files">Which files work</a></li><li><a href="#phone">Step by step on iPhone and iPad</a></li><li><a href="#examples">Examples</a></li><li><a href="#names">Track names and playlists</a></li><li><a href="#make-playlist">Make your own playlist</a></li><li><a href="#night-roll">Night Roll: import to study and edit</a></li><li><a href="#where">Where the files come from</a></li><li><a href="#trouble">If something goes wrong</a></li><li><a href="#other">MIDI, SoundFonts, audio, Fretworks</a></li></ul></nav>
 
 <h2 id="files">Which files work</h2>
 <p>Game music is passed around as small files that hold the notes and the instrument data, not a recording. The apps play them through emulation of the original sound chips, so every channel can be shown, muted and soloed.</p>
@@ -124,6 +124,19 @@
   <li><strong>NSFe</strong> files need no playlist.</li>
   <li><strong>SPC, PSF and USF</strong> files are one song each and carry their own title and game name.</li>
 </ul>
+
+<h2 id="make-playlist">Make your own playlist</h2>
+<p>No playlist came with your <code>.nsf</code> or <code>.gbs</code>? You can write one. It is a plain text file with one line per track.</p>
+<ol class="steps">
+  <li><strong>Find out which number is which song.</strong> Import the file without a playlist and play through the numbered tracks. Note the number and what you hear.</li>
+  <li><strong>Write one line per track</strong>, in the order you want the album to have:
+<pre><code>Lantern Keep.nsf::NSF,1,Title Screen,0:45
+Lantern Keep.nsf::NSF,2,Village Theme,1:30
+Lantern Keep.nsf::NSF,5,Boss\, Part One,2:10</code></pre>
+  Each line is the file name, <code>::NSF</code> (<code>::GBS</code> for Game Boy), the track number, the title and the length as <code>m:ss</code> (or <code>h:mm:ss</code>). A comma inside a title is written <code>\,</code>. Extra fields after the length, such as a fade, are allowed. NSF tracks count from 1; Game Boy (GBS) tracks count from 0.</li>
+  <li><strong>Save it as plain text</strong> with the same name as the music file, ending in <code>.m3u</code>: <code>Lantern Keep.m3u</code>. On a Mac, TextEdit needs <span class="ui">Format &rsaquo; Make Plain Text</span> first. On an iPhone or iPad, use a text editor app that saves to the Files app.</li>
+  <li><strong>Import it</strong> together with the <code>.nsf</code> or <code>.gbs</code>, or on its own to rename an album you already imported. The tracks take your names, in your order.</li>
+</ol>
 
 <h2 id="night-roll">Night Roll: import to study and edit</h2>
 <p>Night Roll reads the same files, and each song becomes a piano roll you can loop, slow down, annotate and edit, one track per sound channel.</p>
