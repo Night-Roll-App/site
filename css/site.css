@@ -223,6 +223,7 @@ code, kbd { font: 0.85em var(--mono); background: var(--panel); border: 1px soli
 .mini h3 { font: 700 0.95rem var(--mono); margin-bottom: 6px; }
 .mini h3::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: var(--app); margin-right: 8px; vertical-align: 1px; }
 .mini p { margin: 0; color: var(--text); font-size: 0.98rem; }
+.mini .cast-pic { display: block; width: 96px; height: 96px; border-radius: 14px; margin-bottom: 12px; }
 
 /* ---------- FAQ ---------- */
 .faq { max-width: 820px; }
