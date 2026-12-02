@@ -38,3 +38,11 @@ in `press/screenshots/retro-player-{iphone,ipad}-*`. The songs on screen are
 made-up chip tunes written for the screenshots ("Crystal Caverns" and friends).
 The Library shot is left off the site: the app labels imported games with
 their console's name.
+
+## Search basics
+
+Every page has a `<title>`, meta description, Open Graph/Twitter tags and a
+`<link rel="canonical">` (same URL as `og:url`). The four app pages and the
+home page carry schema.org JSON-LD (data only, not script); when an app goes
+live, add its `installUrl`/`sameAs` App Store link there too. `sitemap.xml`
+lists every public page (not `404.html` or `review/`); add new pages to it.
