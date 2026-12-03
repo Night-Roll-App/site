@@ -6,7 +6,7 @@ requests (fonts are self-hosted in `fonts/`).
 
 Preview: `python3 -m http.server 8000` in this folder, open http://localhost:8000/
 
-- `index.html` home; `night-roll/`, `fretworks/`, `tuner/`, `retro-player/` app pages
+- `index.html` home; `night-roll/`, `fretworks/`, `tuner/`, `retro-player/`, `piano/` app pages
 - `support/` (contact, FAQ, importing files), `privacy/`, `press/` (+ `press/night-roll-press-kit.zip`)
 - `guides/` step-by-step guides (`guides/import-game-music/` is the import guide with worked examples)
 - `help/` short FAQ pages, one per app (`help/night-roll/`, `help/retro-player/`, `help/fretworks/`, `help/tuner/`)
@@ -39,10 +39,16 @@ made-up chip tunes written for the screenshots ("Crystal Caverns" and friends).
 The Library shot is left off the site: the app labels imported games with
 their console's name.
 
+Piano (2026-12-03, "Coming soon": no price, no App Store link yet) uses three
+iPad shots from night-roll-piano `docs/plans/2026-12-03-get-ready-flow/shots/`
+(a Bach menuet and a D minor scale, no imported songs): `img/shots/pn-*`.
+Its icon is the app's AppIcon; `img/share/piano.png` was drawn to match the
+other share cards.
+
 ## Search basics
 
 Every page has a `<title>`, meta description, Open Graph/Twitter tags and a
-`<link rel="canonical">` (same URL as `og:url`). The four app pages and the
+`<link rel="canonical">` (same URL as `og:url`). The five app pages and the
 home page carry schema.org JSON-LD (data only, not script); when an app goes
 live, add its `installUrl`/`sameAs` App Store link there too. `sitemap.xml`
 lists every public page (not `404.html` or `review/`); add new pages to it.

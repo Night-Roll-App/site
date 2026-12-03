@@ -27,6 +27,7 @@
   --c-fret: #F0596A;
   --c-tuner: #B3A6FF;
   --c-retro: #F08A9A;
+  --c-piano: #3EBF8F;
   --c-green: #3DDC84;
   --app: var(--accent);
 
@@ -75,8 +76,8 @@ code, kbd { font: 0.85em var(--mono); background: var(--panel); border: 1px soli
 .brand .slashes { color: var(--dim); }
 .brand:hover { color: var(--gold); }
 .nav { margin-left: auto; }
-.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
-.nav a { display: block; padding: 8px 12px; border-radius: 8px; text-decoration: none; color: var(--text); font: 500 0.8rem var(--mono); letter-spacing: 0.04em; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; }
+.nav a { display: block; padding: 8px 8px; border-radius: 8px; text-decoration: none; color: var(--text); font: 500 0.76rem var(--mono); letter-spacing: 0.02em; }
 .nav a:hover { background: var(--panel); color: var(--text-strong); }
 .nav a[aria-current="page"] { color: var(--gold); background: var(--panel); }
 .menu { display: none; margin-left: auto; position: relative; }
@@ -290,6 +291,7 @@ code, kbd { font: 0.85em var(--mono); background: var(--panel); border: 1px soli
 .app-fret { --app: var(--c-fret); }
 .app-tuner { --app: var(--c-tuner); }
 .app-retro { --app: var(--c-retro); }
+.app-piano { --app: var(--c-piano); }
 
 /* Martian Mono's width axis: narrow for headings and labels, widest only for the wordmark.
    (The `font` shorthand above resets font-stretch, so it is set here, last.) */
