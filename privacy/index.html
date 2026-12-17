@@ -110,12 +110,15 @@
     <h3>Sounds</h3>
     <p>In the Night Roll web app in a browser, instrument sounds and model files come from public CDNs. Those hosts see the ordinary requests any web page causes (your IP address and the files fetched).</p>
 
+    <h3>Box art (Retro Player)</h3>
+    <p>Retro Player looks up cover pictures for your games. It asks GitHub (api.github.com) for a list of picture names, and asks again about every 30 days. It then fetches each picture it needs from raw.githubusercontent.com. These are plain requests with no cookie, token or ID. The pictures it asks for are chosen by matching the names in your library, so the file names in those requests can reflect games you have. GitHub sees the ordinary requests any web page causes (your IP address and the files fetched). This runs by default after launch, after an import and when the device comes back online. To stop it completely, go to Settings &gt; Covers and choose Off. The Android app does the same.</p>
+
     <h2>What the apps never do</h2>
     <ul>
       <li>No accounts and no sign-in.</li>
       <li>No analytics, crash reporting or advertising SDKs.</li>
       <li>No tracking across apps or websites.</li>
-      <li>The Tuner, Retro Player and Piano make no network requests of their own.</li>
+      <li>The Tuner and Piano make no network requests of their own. Retro Player makes only the box-art requests described above.</li>
     </ul>
     <p>On the App Store, every Night Roll app is labelled <strong>Data Not Collected</strong>.</p>
 
