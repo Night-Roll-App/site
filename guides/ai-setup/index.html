@@ -82,13 +82,13 @@
 <h2 id="s0">Before you start</h2>
 <ul>
   <li>The AI is optional. Every app works fully without it.</li>
-  <li>No app ships an AI key or runs an AI service, and there is no subscription. The AI runs on your iPad, or on a server of your own.</li>
+  <li>No app ships an AI key or runs an AI service, and there is no subscription. The AI runs on your iPad, on a server of your own or, in Night Roll, at an AI company with your own key.</li>
   <li>The Tuner and the Retro Player have no AI.</li>
 </ul>
 <div class="table-scroll"><table class="specs">
   <thead><tr><th scope="col">App</th><th scope="col">On the iPad</th><th scope="col">Your own server</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Night Roll</th><td>Apple's on-device model answers questions about the app; it doesn't edit songs</td><td>The song chat (the co-composer) uses a server at an https address</td></tr>
+    <tr><th scope="row">Night Roll</th><td>Apple's on-device model answers questions about the app; it doesn't edit songs</td><td>The song chat (the co-composer) uses a server at an https address, or your own key from an AI company</td></tr>
     <tr><th scope="row">Fretworks</th><td>Apple's on-device model (Apple Intelligence)</td><td>Your server's address, with a token if it wants one</td></tr>
   </tbody>
 </table></div>
@@ -96,7 +96,8 @@
 <h2 id="s3">Night Roll</h2>
 <ol class="steps">
   <li>Open <span class="ui">Settings &rsaquo; AI</span>.</li>
-  <li><strong>server:</strong> the https address of your server. <strong>model:</strong> leave blank for the default, or type a model id; the menu next to it lists the known ones. <strong>key:</strong> only if your server asks. <strong>context:</strong> the token window the model was loaded with (8192 if you're not sure).</li>
+  <li><strong>With a key:</strong> tap <span class="ui">Connect your AI&hellip;</span>, then <span class="ui">Paste a key</span>. Pick Anthropic, OpenAI, Google or OpenRouter, paste your key and tap <span class="ui">Test and save</span>. You pay that company for what you use. That's all; the steps below are for a server.</li>
+  <li><strong>With a server:</strong> tap <span class="ui">Add profile</span>, then <span class="ui">Direct address</span>, and enter its https address. <strong>model:</strong> leave blank for the default, or type a model id; the menu next to it lists the known ones. <strong>key:</strong> only if your server asks. <strong>context:</strong> the token window the model was loaded with (8192 if you're not sure).</li>
   <li>Tap <span class="ui">Test</span>. It lists the models it can reach.</li>
 </ol>
 <p><strong>On this iPad</strong> (in the model menu, on iPads with Apple Intelligence) uses Apple's on-device model. It answers questions about the app and sends nothing anywhere, but it doesn't run the song chat or edit songs.</p>
